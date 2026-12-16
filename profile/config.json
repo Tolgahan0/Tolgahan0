@@ -1,0 +1,41 @@
+{
+  "username": "Tolgahan0",
+  "name": "Tolgahan Ayaz",
+  "pixelName": "TOLGAHAN",
+  "role": "DevOps Engineer · Backend Engineer",
+  "location": "Turkey",
+  "excludedOrganizations": ["servicepark", "1ware"],
+  "excludedProjects": ["Tolgahan0/fc26", "Tolgahan0/fifa2025"],
+  "featuredProjects": {
+    "Tolgahan0/E2E-Sentinel": {
+      "description": "Self-hosted, AI-assisted quality engineering platform.",
+      "tags": ["E2E testing", "QA"]
+    },
+    "Tolgahan0/Workstation": {
+      "description": "macOS workstation maintenance and cleanup.",
+      "tags": ["macOS"]
+    },
+    "Tolgahan0/DockerCompose": {
+      "description": "Python web app with Docker Compose and Azure Pipelines.",
+      "tags": ["Docker", "CI/CD"]
+    },
+    "Tolgahan0/twitter-v2.0": {
+      "description": "Social feed UI built with Next.js and Firebase.",
+      "tags": ["Next.js", "Firebase"]
+    }
+  },
+  "stack": [
+    ["Go", "siGo"], ["TypeScript", "siTypescript"], ["Docker", "siDocker"],
+    ["Kubernetes", "siKubernetes"], ["PostgreSQL", "siPostgresql"],
+    ["GitHub Actions", "siGithubactions"], ["React", "siReact"], ["Linux", "siLinux"],
+    ["Rust", "siRust"], ["Python", "siPython"], ["Swift", "siSwift"],
+    ["Java", "siOpenjdk"], ["Terraform", "siTerraform"], ["Ansible", "siAnsible"],
+    ["Helm", "siHelm"], ["Arch Linux", "siArchlinux"]
+  ],
+  "links": [
+    ["GitHub", "https://github.com/Tolgahan0", "siGithub"],
+    ["LinkedIn", "https://www.linkedin.com/in/tolgahanayaz"],
+    ["Email", "mailto:tolgahanayazdev@gmail.com", "siGmail"],
+    ["X", "https://x.com/tolgahanayaz0", "siX"]
+  ]
+}

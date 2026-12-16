@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="90" viewBox="0 0 1280 90" role="img">
+<title>Public projects</title>
+<style>
+@font-face{font-family:CardMono;src:url(data:font/woff2;base64,d09GMgABAAAAAAZ8ABAAAAAADMQAAAYhAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGjobHhxaBmA/U1RBVF4AahEICoxQiiALNAABNgIkA2QEIAWEPgcgDAcbRApRVHGGIft5kLkpb1biTs3Dld4WETX1/eipKZrmuLgG8VTnV69nou5vLiAmt4Wu8knQJEueyBmys+ZEB9zM7GYjbHgT4gAU3QuqVZQAq68fYXJvYWoJZxooBWXCAeLx+7m62zyKxqESKmktkx73sPsPPE29IeIhESlBk2gyj2skCNlDJrTEizbtxmoOcdX/vRABogAAhQ/BQvDgQfDJpJ3qQhTRCLHFhXhKSXCAJusuCY2atOpEOjaA6wJM5FaClHh+/aj+k8aQC0inDi3zyHznTEX0llFjB44iHYkx2AD4PV4U3200tuomy/CAWqC6AWgJJ0sfBqUeQEGAwFk4s0UDOEkec/n3vwPODaVUHglrn94FVUQ9APJIQdhupoAkkoBCJE4dOmySAP/RSHLyUGRyKhaCkjgW1gSK2rIM1FEnVDHpA5DTXlCLOLEQ0CfTheLChyQBeWgYhMVNmHu3U9QnatT0L90f7h13t7sB3I3u+tNr9YMngL5RJMhsxgKQDgAqAMgAyFdQswAUApAFAEBQIQcBDmPUGxyzQvYC8UYHsk1qTI56xQydlKpjYoulJMSklE5MiDIeY0cj7bUwHCboOForqxp6V0IRrTsviMCed42R0G29wMnSd0W2YDhKi04NOl2UYaIX3CR4q795WHGN9hg6VbGQ1MIkWweREATDPkXqHO/vrDf0NRs5XNA4zvoWQX3iEqaLGFuLLilGwhC1Vncjt63njF7RxtJiDrgZzXUQsgHKeAzsyqu0tcytjKjN0eCmcxwv1lJ20NHRWzSI4WPGgAybtNAdxVvBFMuRQLZ9yVYRGaYritvTDxcvyEwqRyg7FaAlFClyO8csv2aab4iR41WskZtQNyOZr1cc1srYowQPVbaEwxwqKh4j5kS1QSP1b3cbdW55HnRGLjhuy05c9hjBo+/MvMTzVAxwPvglHcjieEjE8cLblu7onr1D2EQhJmRy4Q6OLWDXaAM2y0VuxSe8AdRO4vQmMyabZ8xnXrbH8t6LnDRHBo2SQd35nvJdvZ+BOtDIqJAUF8bwS7wuYbW4mGCUlCkw5jnhNqpMavmIgnthUT4X0sTeOnuDPg38A2w32kuyXfJrk56ZUGJX3Ax5PCFNEvvqNKaEPMhvwoldZ0IgCxMcc5/wBMZMUqOSKC5OmHUcv8TDC4slRkWLliehY1Ibj2Eo6FLfO8RyS2odLFcuIfHfdEGflY2QVMz6F8TpjWYNbWQLgjQhRjSqSeH1kePMcQ8yqhQnmBN1UdmeD8zzI2Ae4L2xomakldEmX8g+jaNCAnJ4kIZuYOnwcPsik+w8YIB5j2mLaESK77xh6qX1X5gKgYVy8pY2uu/PA6ZI0mitv9YBkEX0ZOGz3pQSvQMUcaZE0d6WThZPC0+aTjWeq6763Hi62ammV9XVt8WNmCJ4Q/qrALVnVw08Ayw32kmyXJJE1oq40C7Ecg9BeiFCcCdM3EIBKTHxxmCiiD1WUg2HNVhjC4+6GnAFIqQC/t7fe2XVmMa8ltiJujvZguam70+Vpl1OG4VM5TK4W/Ue5VE8/L+jdehLa+PGWWVWt5x2aoXGa/WDaFOdmqYOMYcO4UOvmUdUXdHeDqBT36lJnxu7CYmUy4NSovybvplJ0HV++5papqGBqa0xEpJYhCzAS1qsqsz9RWdAKQCdAVXSCoD9W8nFlwigqth1yr9xPbG1vqVb1juAh7e3rIDDHtz8/Ku626W6WS+oxioABH4gbIhNaP/XrUMCAaV3Ccs0E4OzFcFSi7hE1J1ZhNql5BRMAG7lQk8AvEZYdsUO/OzFy383CwUYFmAhdgA4ys8qX8jidb4ihuv5FrXYmW9TinC+hww0eV5K0FhOIIqUVpsCxfxYotBXiSMT6GDCGJ9xSrNQfVRMgE3IFRHtkkrK9izSNJ+YcTO0Joyb0AMjJGLOKJ9pViHTZsSmPqqeQXoZZIABfHu9XkP9VMTmEqJCErJPb8ydcTJlwqQl06eIhyr6Y1c95g6E5nHILoNpyMSFBLAuZE6kaFdMLxLtlK5Zkw2XgL7QExGb7D3Hr5fAZV+tj2Gtfacb6SCJoHbuYAYBCD0Pirs77cUAAA==) format('woff2')}
+
+text{font-family:CardMono,monospace}
+.pop{transform-box:fill-box;transform-origin:center;animation:build 12s ease-in-out var(--delay,0ms) infinite}
+.flip{transform-box:fill-box;transform-origin:center;animation:flip 12s ease-in-out var(--delay,0ms) infinite}
+.drop{transform-box:fill-box;transform-origin:center;animation:drop 12s ease-in-out var(--delay,0ms) infinite}
+@keyframes build{0%,96%,100%{opacity:0;transform:scale(.35)} 11%,91%{opacity:1;transform:scale(1)}}
+@keyframes flip{0%,96%,100%{opacity:0;transform:scaleX(.12)} 11%,91%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%,96%,100%{opacity:0;transform:translateY(-16px)} 11%,91%{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.pop,.flip,.drop{animation:none}}
+</style>
+<rect x="0.5" y="0.5" width="1279" height="89" rx="14" fill="#140A0B" stroke="#432529"/>
+<rect x="32" y="33" width="16" height="16" rx="4" fill="#FF5A5E"/><text x="62" y="50" font-size="30" fill="#FBF3EC" text-anchor="start">Projects</text><text x="1248" y="50" font-size="20" fill="#C5A8A4" text-anchor="end">Latest commits on default branches</text>
+</svg>
