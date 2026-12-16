@@ -8,21 +8,6 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/commits-dark.svg"><img src="./profile/cards/commits-light.svg" width="100%" alt="Recent public project commits"></picture>
 </p>
 
-<details>
-<summary>View commit links</summary>
-<ul>
-  <li><a href="https://github.com/Tolgahan0/Workstation/commit/25db59052c4b424be5189cd44fac2b73a3125dde">25db590 · Tolgahan0/Workstation</a> — v1.9.21: Güvenli temizlik alanları (Docker, simülatörler, yapay zekâ önbellekleri); 0 B temizlik hatası — araç komutları ev klasöründe (pnpm EROFS), açık dosyalar yerinde bırakılıp gerisi temizlenir, uv cache prune, macOS hizmeti önbellekleri silinmez, gerçek açılan alan</li>
-  <li><a href="https://github.com/Tolgahan0/Workstation/commit/6a45e2d8c5bd7f6ac57b9b6e533f4daddc3c5a17">6a45e2d · Tolgahan0/Workstation</a> — v1.9.20: imza — geçici anahtarlık codesign arama listesine eklenir (CI)</li>
-  <li><a href="https://github.com/Tolgahan0/Workstation/commit/81a5d39fc734ab21f436152b84152d54d530e01c">81a5d39 · Tolgahan0/Workstation</a> — v1.9.20: Tam Disk Erişimi döngüsü — kalıcı imza (kendinden imzalı sertifika, sabit tanımlı gereksinim), TCC.db ile güvenilir yoklama, &#39;Tam Disk Erişimi: var / yok&#39; satırı, macOS korumalı klasörler ayrı, rapor kalıcı ve izin sonrası tarama kendiliğinden sürer</li>
-  <li><a href="https://github.com/Tolgahan0/Workstation/commit/75323841ab34e4b1738b0549f5ead8e29d9769a9">7532384 · Tolgahan0/Workstation</a> — v1.9.19: Büyük bilinmeyenler kuralları (cihaz desteği, Codex çalışma zamanları, bulut/mesajlaşma silinmez, build çıktıları, büyük üst klasörler bölünür, CloudStorage sayaç hatası), Mole&#39;dan 27 geliştirici önbelleği (THIRD_PARTY_NOTICES), simülatör bellek tekilleştirme ve gizli açık simülatör önerisi</li>
-  <li><a href="https://github.com/Tolgahan0/Workstation/commit/aac332c58007d9e9c5b4806770200a5c4373645b">aac332c · Tolgahan0/Workstation</a> — v1.9.19: disk kartı düğme satırı taşmıyor (Tam tarama sığmazsa ikinci satıra iner)</li>
-</ul>
-</details>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/organizations-dark.svg"><img src="./profile/cards/organizations-light.svg" width="100%" alt="No public GitHub organizations"></picture>
-</p>
-
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img src="./profile/cards/stack-light.svg" width="100%" alt="Go · TypeScript · Docker · Kubernetes · PostgreSQL · GitHub Actions · React · Linux · Rust · Python · Swift · Java · Terraform · Ansible · Helm · Arch Linux"></picture>
 </p>
@@ -47,7 +32,7 @@
 
 <p align="center">
   <a href="https://github.com/Tolgahan0/DockerCompose"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"><img src="./profile/cards/project-3-light.svg" width="49%" alt="Tolgahan0/DockerCompose — Python web app with Docker Compose and Azure Pipelines. — Latest commit: Set up CI with Azure Pipelines"></picture></a>
-  <a href="https://github.com/Tolgahan0/twitter-v2.0"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg"><img src="./profile/cards/project-4-light.svg" width="49%" alt="Tolgahan0/twitter-v2.0 — Social feed UI built with Next.js and Firebase. — Latest commit: Update README.md"></picture></a>
+  <a href="https://github.com/Tolgahan0/openvidu_DevOps"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg"><img src="./profile/cards/project-4-light.svg" width="49%" alt="Tolgahan0/openvidu_DevOps — OpenVidu video conferencing platform fork. — Latest commit: openvidu-java-client: fix javadoc errors"></picture></a>
 </p>
 
 <p align="center">

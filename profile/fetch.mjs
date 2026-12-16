@@ -106,10 +106,9 @@ const query = `
   }
 `;
 
-const [result, user, memberships, ownRepos, calendar] = await Promise.all([
+const [result, user, ownRepos, calendar] = await Promise.all([
   request('/graphql', { method: 'POST', body: JSON.stringify({ query, variables: { username } }) }),
   request(`/users/${username}`),
-  pages(`/users/${username}/orgs`),
   pages(`/users/${username}/repos?type=owner&sort=pushed&direction=desc`),
   publicCalendar()
 ]);
@@ -118,12 +117,6 @@ if (result.errors || !result.data?.user) {
   throw new Error(`GitHub contribution query failed: ${JSON.stringify(result.errors)}`);
 }
 const contributions = result.data.user.contributionsCollection;
-
-const organizations = (await Promise.all(memberships.map(({ login }) =>
-  request(`/orgs/${login}`, {}, [404])
-))).filter(org => org && !excluded.has(normalize(org.login)) && !excluded.has(normalize(org.name)))
-  .map(org => ({ login: org.login, name: org.name || org.login, url: org.html_url }))
-  .sort((a, b) => a.login.localeCompare(b.login));
 
 const publicRepos = ownRepos.filter(repo => repo.visibility === 'public');
 const owned = new Map(publicRepos.map(repo => [repo.full_name.toLowerCase(), repo]));
@@ -139,10 +132,9 @@ for (const name of [...featured, ...contributing, ...publicRepos
 }
 
 const newest = (a, b) => b.date.localeCompare(a.date);
-function commitInfo({ sha, html_url, commit }, project, branch) {
+function commitInfo({ sha, commit }, project, branch) {
   return {
     sha: sha.slice(0, 7),
-    url: html_url,
     date: commit.committer?.date ?? commit.author.date,
     title: commit.message.split(/\r?\n/, 1)[0],
     project,
@@ -202,11 +194,10 @@ const data = {
   },
   calendar,
   languages: Object.entries(bytes).sort((a, b) => b[1] - a[1]),
-  organizations,
   projects,
   commits
 };
 
 await mkdir(new URL('./data/', import.meta.url), { recursive: true });
 await writeFile(new URL('./data/github.json', import.meta.url), JSON.stringify(data, null, 2) + '\n');
-console.log(`Fetched ${organizations.length} public organizations, ${projects.length} projects and ${commits.length} recent commits.`);
+console.log(`Fetched ${projects.length} projects and ${commits.length} recent commits.`);

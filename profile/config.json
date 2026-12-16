@@ -5,7 +5,7 @@
   "role": "DevOps Engineer · Backend Engineer",
   "location": "Turkey",
   "excludedOrganizations": ["servicepark", "1ware"],
-  "excludedProjects": ["Tolgahan0/fc26", "Tolgahan0/fifa2025"],
+  "excludedProjects": ["Tolgahan0/fc26", "Tolgahan0/fifa2025", "Tolgahan0/twitter-v2.0"],
   "featuredProjects": {
     "Tolgahan0/E2E-Sentinel": {
       "description": "Self-hosted, AI-assisted quality engineering platform.",
@@ -19,9 +19,9 @@
       "description": "Python web app with Docker Compose and Azure Pipelines.",
       "tags": ["Docker", "CI/CD"]
     },
-    "Tolgahan0/twitter-v2.0": {
-      "description": "Social feed UI built with Next.js and Firebase.",
-      "tags": ["Next.js", "Firebase"]
+    "Tolgahan0/openvidu_DevOps": {
+      "description": "OpenVidu video conferencing platform fork.",
+      "tags": ["WebRTC", "CI/CD"]
     }
   },
   "stack": [
