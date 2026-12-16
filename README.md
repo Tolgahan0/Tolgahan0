@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="74 commits · 0 prs · 0 issues · 1 stars · 35 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="75 commits · 0 prs · 0 issues · 1 stars · 35 repos"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Language breakdown by bytes across public source repositories"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/contributions-dark.svg"><img src="./profile/cards/contributions-light.svg" width="100%" alt="Past year: 1882 GitHub contributions"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/contributions-dark.svg"><img src="./profile/cards/contributions-light.svg" width="100%" alt="Past year: 1883 GitHub contributions"></picture>
 </p>
 
 <p align="center">
