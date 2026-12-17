@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="75 commits · 0 prs · 0 issues · 1 stars · 35 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="76 commits · 0 prs · 0 issues · 1 stars · 35 repos"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Language breakdown by bytes across public source repositories"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/contributions-dark.svg"><img src="./profile/cards/contributions-light.svg" width="100%" alt="Past year: 1883 GitHub contributions"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/contributions-dark.svg"><img src="./profile/cards/contributions-light.svg" width="100%" alt="Past year: 1908 GitHub contributions"></picture>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Tolgahan0/E2E-Sentinel"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><img src="./profile/cards/project-1-light.svg" width="49%" alt="Tolgahan0/E2E-Sentinel — Self-hosted, AI-assisted quality engineering platform. — Latest commit: Update README to reflect flaky test dashboard, GitHub CI PR polling, and AI fix-proposal source context"></picture></a>
+  <a href="https://github.com/Tolgahan0/E2E-Sentinel"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><img src="./profile/cards/project-1-light.svg" width="49%" alt="Tolgahan0/E2E-Sentinel — Self-hosted, AI-assisted quality engineering platform. — Latest commit: Scope Docker service discovery to the Compose file"></picture></a>
   <a href="https://github.com/Tolgahan0/Workstation"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg"><img src="./profile/cards/project-2-light.svg" width="49%" alt="Tolgahan0/Workstation — macOS workstation maintenance and cleanup. — Latest commit: v1.9.21: Güvenli temizlik alanları (Docker, simülatörler, yapay zekâ önbellekleri); 0 B temizlik hatası — araç komutları ev klasöründe (pnpm EROFS), açık dosyalar yerinde bırakılıp gerisi temizlenir, uv cache prune, macOS hizmeti önbellekleri silinmez, gerçek açılan alan"></picture></a>
 </p>
 
