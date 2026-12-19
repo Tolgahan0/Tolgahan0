@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/contributions-dark.svg"><img src="./profile/cards/contributions-light.svg" width="100%" alt="Past year: 1913 GitHub contributions"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/contributions-dark.svg"><img src="./profile/cards/contributions-light.svg" width="100%" alt="Past year: 1914 GitHub contributions"></picture>
 </p>
 
 <p align="center">
